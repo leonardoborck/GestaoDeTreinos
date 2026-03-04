@@ -76,7 +76,7 @@ app.withTypeProvider<ZodTypeProvider>().route({
   method: "GET",
   url: "/",
   schema: {
-    description: "Hello World",
+    description: "Hello world",
     tags: ["Hello World"],
     response: {
       200: z.object({
